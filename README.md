@@ -18,10 +18,6 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
 
 ---
 
-## Technologies & Tools
-
-> Tools, languages, and frameworks that I work with:
-
 <div align="center">
 <table align="center">
   <!-- Row 1: Languages & APIs -->
@@ -60,7 +56,7 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
     </td>
   </tr>
 
-  <!-- Row 2: Frameworks & Frontend -->
+  <!-- Row 2: Frameworks & Package Managers -->
   <tr>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="52" height="52" alt="Laravel" />
@@ -75,8 +71,8 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
       <br>Tailwind
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="52" height="52" alt="Vite" />
-      <br>Vite
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="52" height="52" alt="Composer" />
+      <br>Composer
     </td>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="52" height="52" alt="Bootstrap" />
@@ -96,7 +92,7 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
     </td>
   </tr>
 
-  <!-- Row 3: Databases, Environments & Tools -->
+  <!-- Row 3: Databases, IDEs & Design -->
   <tr>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="52" height="52" alt="SQLite" />
@@ -105,10 +101,11 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code" />
       <br>VS Code
- <td align="center" width="96">
-  <img src="https://dummyimage.com/64x64/111827/38bdf8.png&text=AG" width="52" height="52" alt="Antigravity" />
-  <br>Antigravity
-</td>
+    </td>
+    <td align="center" width="96">
+      <img src="https://dummyimage.com/64x64/111827/38bdf8.png&text=AG" width="52" height="52" alt="Antigravity" />
+      <br>Antigravity
+    </td>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="52" height="52" alt="Android Studio" />
       <br>Android Studio
@@ -126,8 +123,8 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
       <br>Canva
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="52" height="52" alt="Postman" />
-      <br>Postman
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="52" height="52" alt="Ubuntu" />
+      <br>Ubuntu
     </td>
   </tr>
 </table>
