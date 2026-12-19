@@ -1,12 +1,12 @@
-# Hi there, I'm Rizki Maulana! 👋
+# Hi there, 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+(RPL)+Student;Full-Stack+Web+%26+Mobile+Developer;Laravel+%7C+Flutter+%7C+REST+API" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+Student;Web+%26+Mobile+Developer;IoT+%26+Cloud+Enthusiast" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rizkim1238&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/rizkim1238?tab=followers"><img src="https://img.shields.io/github/followers/rizkim1238?label=Followers&logo=github&style=flat-square&color=36BCF7" alt="GitHub Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=fikrihaikal17&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/fikrihaikal17?tab=followers"><img src="https://img.shields.io/github/followers/fikrihaikal17?label=Followers&logo=github&style=flat-square&color=36BCF7" alt="GitHub Followers" /></a>
   <img src="https://img.shields.io/badge/Location-Indonesia-36BCF7?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
 </p>
 
@@ -14,7 +14,7 @@
 
 ## About Me
 
-I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack web and mobile development. I build multi-platform apps, RESTful APIs, and clean UI workflows using Laravel, Flutter, and modern tooling.
+I am a Software Engineering student passionate about technology, web & mobile development, and IoT & Cloud computing. I enjoy building innovative projects, expanding my technical skill set, and turning complex problems into simple, elegant, and maintainable solutions.
 
 ---
 
@@ -27,8 +27,209 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
   <!-- Row 1: Languages & APIs -->
   <tr>
     <td align="center" width="96">
+      <img src="./assets/icons/js.svg" width="52" height="52" alt="JavaScript" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/ts.svg" width="52" height="52" alt="TypeScript" />
+      <br>TypeScript
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/python.svg" width="52" height="52" alt="Python" />
+      <br>Python
+    </td>
+    <td align="center" width="96">
       <img src="./assets/icons/php.svg" width="52" height="52" alt="PHP" />
       <br>PHP
     </td>
     <td align="center" width="96">
-      <img src="./assets/
+      <img src="./assets/icons/dart.svg" width="52" height="52" alt="Dart" />
+      <br>Dart
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/html.svg" width="52" height="52" alt="HTML" />
+      <br>HTML
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/css.svg" width="52" height="52" alt="CSS" />
+      <br>CSS
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/restapi.svg" width="52" height="52" alt="Rest API" />
+      <br>Rest API
+    </td>
+  </tr>
+
+  <!-- Row 2: Frameworks & Libraries -->
+  <tr>
+    <td align="center" width="96">
+      <img src="./assets/icons/laravel.svg" width="52" height="52" alt="Laravel" />
+      <br>Laravel
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/flutter.svg" width="52" height="52" alt="Flutter" />
+      <br>Flutter
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/react.svg" width="52" height="52" alt="React" />
+      <br>React
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/vue.svg" width="52" height="52" alt="Vue" />
+      <br>Vue.js
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/nodejs.svg" width="52" height="52" alt="Node.js" />
+      <br>Node.js
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/tailwind.svg" width="52" height="52" alt="Tailwind" />
+      <br>Tailwind
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/bootstrap.svg" width="52" height="52" alt="Bootstrap" />
+      <br>Bootstrap
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/nginx.svg" width="52" height="52" alt="Nginx" />
+      <br>Nginx
+    </td>
+  </tr>
+
+  <!-- Row 3: Databases & DevOps -->
+  <tr>
+    <td align="center" width="96">
+      <img src="./assets/icons/mysql.svg" width="52" height="52" alt="MySQL" />
+      <br>MySQL
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/postgresql.svg" width="52" height="52" alt="PostgreSQL" />
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/firebase.svg" width="52" height="52" alt="Firebase" />
+      <br>Firebase
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/gcp.svg" width="52" height="52" alt="GCP" />
+      <br>GCP
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/ubuntu.svg" width="52" height="52" alt="Ubuntu" />
+      <br>Ubuntu
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/npm.svg" width="52" height="52" alt="npm" />
+      <br>npm
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/git.svg" width="52" height="52" alt="Git" />
+      <br>Git
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/github.svg" width="52" height="52" alt="GitHub" />
+      <br>GitHub
+    </td>
+  </tr>
+
+  <!-- Row 4: Tools, IDEs & Design -->
+  <tr>
+    <td align="center" width="96">
+      <img src="./assets/icons/vscode.svg" width="52" height="52" alt="VS Code" />
+      <br>VS Code
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/androidstudio.svg" width="52" height="52" alt="Android Studio" />
+      <br>Android Studio
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/antigravity.svg" width="52" height="52" alt="Antigravity" />
+      <br>Antigravity
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/figma.svg" width="52" height="52" alt="Figma" />
+      <br>Figma
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/arduino.svg" width="52" height="52" alt="Arduino" />
+      <br>Arduino
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/ai.svg" width="52" height="52" alt="Illustrator" />
+      <br>Illustrator
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/canva.svg" width="52" height="52" alt="Canva" />
+      <br>Canva
+    </td>
+    <td align="center" width="96">
+      <img src="./assets/icons/postman.svg" width="52" height="52" alt="Postman" />
+      <br>Postman
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## GitHub Stats & Activity
+
+<div align="center">
+  <img height="165em" src="https://streak-stats.demolab.com/?user=fikrihaikal17&theme=tokyonight&hide_border=false" alt="GitHub Streak Stats" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fikrihaikal17&layout=compact&langs_count=6&theme=tokyonight" alt="Top Languages" />
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/output/pacman-contribution-graph-dark.svg"
+      width="100%"
+    />
+  </picture>
+</div>
+
+---
+
+## Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fikriihaikall)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fikrii_haikalll17/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fikrihaikal170308@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+6281246995873)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7zNW98HY)
+
+</div>
+
+---
+
+## Quote of the Day
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&category=programming" alt="Programming Tech Quote" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e3a8a,70:0284c7,100:38bdf8&height=120&section=footer" width="100%" alt="Tech Cyber Wave" />
+</div>
+
+<div align="center">
+  <h3>Thanks for visiting! Have a great day! 😄</h3>
+  <p>Star my repositories if you find them interesting!</p>
+</div>
