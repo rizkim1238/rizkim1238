@@ -107,9 +107,13 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
       <br>VS Code
     </td>
     <td align="center" width="96">
-      <img src="https://img.shields.io/badge/AI-IDE-0f172a?style=flat-square" width="52" height="52" alt="Antigravity" />
-      <br>Antigravity
-    </td>
+  <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="Antigravity">
+    <rect width="64" height="64" rx="14" fill="#111827" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <path d="M32 13L47 46h-7.5l-3-7H27.5l-3 7H17L32 13zm0 13.5L29.6 34h4.8L32 26.5z" fill="#38bdf8"/>
+    <circle cx="32" cy="51" r="2.5" fill="#7dd3fc"/>
+  </svg>
+  <br>Antigravity
+</td>
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="52" height="52" alt="Android Studio" />
       <br>Android Studio
