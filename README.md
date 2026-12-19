@@ -20,8 +20,6 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
 
 ## Technologies & Tools
 
-## Technologies & Tools
-
 > Tools, languages, and frameworks that I work with:
 
 <div align="center">
@@ -29,35 +27,35 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
   <!-- Row 1: Languages & APIs -->
   <tr>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/php.svg" width="52" height="52" alt="PHP" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="52" height="52" alt="PHP" />
       <br>PHP
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/dart.svg" width="52" height="52" alt="Dart" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="52" height="52" alt="Dart" />
       <br>Dart
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/js.svg" width="52" height="52" alt="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" alt="JavaScript" />
       <br>JavaScript
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/html.svg" width="52" height="52" alt="HTML" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="52" height="52" alt="HTML" />
       <br>HTML
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/css.svg" width="52" height="52" alt="CSS" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="52" height="52" alt="CSS" />
       <br>CSS
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/restapi.svg" width="52" height="52" alt="REST API" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="52" height="52" alt="REST API" />
       <br>REST API
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/git.svg" width="52" height="52" alt="Git" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="52" height="52" alt="Git" />
       <br>Git
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/github.svg" width="52" height="52" alt="GitHub" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="52" height="52" alt="GitHub" />
       <br>GitHub
     </td>
   </tr>
@@ -65,35 +63,35 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
   <!-- Row 2: Frameworks & Frontend -->
   <tr>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/laravel.svg" width="52" height="52" alt="Laravel" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="52" height="52" alt="Laravel" />
       <br>Laravel
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/flutter.svg" width="52" height="52" alt="Flutter" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="52" height="52" alt="Flutter" />
       <br>Flutter
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/tailwind.svg" width="52" height="52" alt="Tailwind CSS" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="52" height="52" alt="Tailwind CSS" />
       <br>Tailwind
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/vite.svg" width="52" height="52" alt="Vite" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="52" height="52" alt="Vite" />
       <br>Vite
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/bootstrap.svg" width="52" height="52" alt="Bootstrap" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="52" height="52" alt="Bootstrap" />
       <br>Bootstrap
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/nodejs.svg" width="52" height="52" alt="Node.js" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="52" height="52" alt="Node.js" />
       <br>Node.js
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/npm.svg" width="52" height="52" alt="npm" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="52" height="52" alt="npm" />
       <br>npm
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/mysql.svg" width="52" height="52" alt="MySQL" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="52" height="52" alt="MySQL" />
       <br>MySQL
     </td>
   </tr>
@@ -101,35 +99,35 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
   <!-- Row 3: Databases, Environments & Tools -->
   <tr>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/sqlite.svg" width="52" height="52" alt="SQLite" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="52" height="52" alt="SQLite" />
       <br>SQLite
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/vscode.svg" width="52" height="52" alt="VS Code" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code" />
       <br>VS Code
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/antigravity.svg" width="52" height="52" alt="Antigravity" />
+      <img src="https://img.shields.io/badge/AI-IDE-0f172a?style=flat-square" width="52" height="52" alt="Antigravity" />
       <br>Antigravity
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/androidstudio.svg" width="52" height="52" alt="Android Studio" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="52" height="52" alt="Android Studio" />
       <br>Android Studio
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/figma.svg" width="52" height="52" alt="Figma" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="52" height="52" alt="Figma" />
       <br>Figma
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/ai.svg" width="52" height="52" alt="Illustrator" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg" width="52" height="52" alt="Illustrator" />
       <br>Illustrator
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/canva.svg" width="52" height="52" alt="Canva" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="52" height="52" alt="Canva" />
       <br>Canva
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/fikrihaikal17/fikrihaikal17/main/assets/icons/postman.svg" width="52" height="52" alt="Postman" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="52" height="52" alt="Postman" />
       <br>Postman
     </td>
   </tr>
