@@ -105,8 +105,8 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
     <td align="center" width="96">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code" />
       <br>VS Code
-  <td align="center" width="96">
-  <img src="https://img.shields.io/badge/AG-IDE-38bdf8?style=for-the-badge&logo=data:image/svg+xml;base64," width="52" height="52" alt="Antigravity" />
+ <td align="center" width="96">
+  <img src="https://dummyimage.com/64x64/111827/38bdf8.png&text=AG" width="52" height="52" alt="Antigravity" />
   <br>Antigravity
 </td>
     <td align="center" width="96">
