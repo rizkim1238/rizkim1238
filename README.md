@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,40:1e3a8a,100:38bdf8&height=135&section=header&text=Rizki%20Maulana&fontSize=40&fontColor=f8fafc&fontAlignY=45&desc=Software%20Engineering%20(RPL)&descAlignY=70&descSize=16&animation=scaleIn" width="100%" alt="Rizki Maulana" />
+  <h2 style="margin:0; padding:14px 20px; border-radius:10px; background:#0d1117; border:1px solid #1f2937; color:#f8fafc; font-family:ui-sans-serif,system-ui,sans-serif;">
+    Hi there, I'm <span style="color:#38bdf8;">Rizki Maulana</span>! 👋
+  </h2>
 </div>
 
 <div align="center">
