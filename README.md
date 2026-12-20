@@ -1,7 +1,5 @@
 <div align="center">
-  <h2 style="margin:0; padding:14px 20px; border-radius:10px; background:#0d1117; border:1px solid #1f2937; color:#f8fafc; font-family:ui-sans-serif,system-ui,sans-serif;">
-    Hi there, I'm <span style="color:#38bdf8;">Rizki Maulana</span>! 👋
-  </h2>
+  <img src="./assets/header.svg" width="100%" alt="Hi there, I'm Rizki Maulana!" />
 </div>
 
 <div align="center">
