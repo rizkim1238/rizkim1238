@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0f172a,100:0284c7&height=92&section=header&text=Rizki%20Maulana&fontSize=34&fontColor=e2e8f0&fontAlignY=62" width="100%" alt="Rizki Maulana" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e3a8a,70:0284c7,100:38bdf8&height=160&section=header&text=Rizki%20Maulana&fontSize=42&fontColor=e2e8f0&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Rizki Maulana" />
 </div>
 
 <div align="center">
