@@ -16,7 +16,10 @@
 
 ## About Me
 
-Software Engineering (RPL) student at **SMKN 1 Ciamis** · Building multi-platform apps, RESTful APIs, and clean UI workflows with **Laravel**, **Flutter**, and modern tooling.
+<div align="center">
+  <img src="./assets/about.svg" width="100%" alt="About Me" />
+</div>
+
 ---
 
 ## Technologies & Tools
