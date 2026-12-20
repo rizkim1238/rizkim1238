@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 132" width="820" height="132" role="img" aria-label="Hi there, I&#39;m Rizki Maulana!">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#082f49" />
+    </linearGradient>
+
+    
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="25%" stop-color="#e0f2fe" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="75%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.32">
+        <animate attributeName="stop-opacity" values="0.16;0.36;0.16" dur="4.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <style>
+      .fade-in {
+        opacity: 0;
+        animation: fadeIn 0.8s ease-out forwards;
+      }
+      @keyframes fadeIn {
+        to { opacity: 1; }
+      }
+      .pulse-dot {
+        animation: pulse 2s ease-in-out infinite;
+        transform-origin: 668px 33px;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(0.8); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="130" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="1" width="818" height="130" rx="16" fill="url(#grid)" />
+  <rect x="1" y="1" width="818" height="130" rx="16" fill="url(#glowLeft)" />
+
+  
+  <rect x="0" y="22" width="5" height="88" rx="2.5" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="652" y="20" width="144" height="26" rx="13" fill="#0c4a6e" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.35" />
+  <circle class="pulse-dot" cx="668" cy="33" r="4" fill="#38bdf8" />
+  <text x="680" y="37" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    rizkim1238
+  </text>
+
+  
+  <text class="fade-in" x="34" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8">
+    Hi there, I'm <tspan fill="url(#textGrad)">Rizki Maulana</tspan>
+  </text>
+
+  
+  <line x1="34" y1="96" x2="34" y2="96" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+    <animate attributeName="x2" from="34" to="220" dur="0.9s" fill="freeze" />
+  </line>
+  <text class="fade-in" x="234" y="100" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+    // profile.readme
+  </text>
+</svg>
