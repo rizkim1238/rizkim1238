@@ -59,7 +59,7 @@ I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack
 
 ## Connect with Me
 
-<<div align="center">
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/rizkim1238)
 [![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=f87171)](mailto:rmau2023@gmail.com)
