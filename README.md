@@ -16,8 +16,7 @@
 
 ## About Me
 
-I am a Software Engineering (RPL) student at SMKN 1 Ciamis focused on full-stack web and mobile development. I build multi-platform apps, RESTful APIs, and clean UI workflows using Laravel, Flutter, and modern tooling.
-
+Software Engineering (RPL) student at **SMKN 1 Ciamis** · Building multi-platform apps, RESTful APIs, and clean UI workflows with **Laravel**, **Flutter**, and modern tooling.
 ---
 
 ## Technologies & Tools
