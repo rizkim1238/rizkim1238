@@ -81,10 +81,5 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e3a8a,70:0284c7,100:38bdf8&height=120&section=footer" width="100%" alt="Tech Cyber Wave" />
-</div>
-
-<div align="center">
-  <h3>Thanks for visiting! Have a great day! 😄</h3>
-  <p>Star my repositories if you find them interesting!</p>
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </div>
