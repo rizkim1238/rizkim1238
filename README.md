@@ -1,4 +1,6 @@
-# Hi there, I'm Rizki Maulana! 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0f172a,100:0284c7&height=92&section=header&text=Rizki%20Maulana&fontSize=34&fontColor=e2e8f0&fontAlignY=62" width="100%" alt="Rizki Maulana" />
+</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+(RPL)+Student;Full-Stack+Web+%26+Mobile+Developer;Laravel+%7C+Flutter+%7C+REST+API" alt="Typing SVG" />
