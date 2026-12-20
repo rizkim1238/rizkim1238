@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 195" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#0c4a6e" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="40%" stop-color="#0f172a" />
+      <stop offset="75%" stop-color="#0369a1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="crestLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="820" height="195" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    
+    <g>
+      <path d="M0 44 Q 205 10, 410 44 T 820 44 T 1230 44 T 1640 44 L 1640 195 L 0 195 Z" fill="url(#waveBack)" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-820 0" dur="14s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g>
+      <path d="M-820 56 Q -615 20, -410 56 T 0 56 T 410 56 T 820 56 L 820 195 L -820 195 Z" fill="url(#waveFront)" />
+      <path d="M-820 56 Q -615 20, -410 56 T 0 56 T 410 56 T 820 56" fill="none" stroke="url(#crestLine)" stroke-width="2" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="820 0" dur="9s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <text x="410" y="114" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">
+    Thanks for visiting! Have a great day.
+  </text>
+  <text x="410" y="148" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    Star my repositories if you find them interesting.
+  </text>
+</svg>
