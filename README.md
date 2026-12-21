@@ -81,5 +81,5 @@
 ---
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+  <img src="./assets/footerr.svg" width="100%" alt="Thanks for visiting" />
 </div>
