@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="100%" role="img" aria-label="Thanks for visiting! Have a great day.">
+  <defs>
+    <linearGradient id="bgSea" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020613" />
+      <stop offset="55%" stop-color="#051328" />
+      <stop offset="100%" stop-color="#041b34" />
+    </linearGradient>
+
+    <radialGradient id="oceanGlow" cx="72%" cy="68%" r="62%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#020613" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#020613" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+
+    <linearGradient id="waveDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07223d" stop-opacity="0.78" />
+      <stop offset="55%" stop-color="#093b63" stop-opacity="0.84" />
+      <stop offset="100%" stop-color="#051c33" stop-opacity="0.78" />
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06375c" stop-opacity="0.84" />
+      <stop offset="50%" stop-color="#0b6294" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#052b4a" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="waveFore" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07436e" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#0284c7" stop-opacity="0.86" />
+      <stop offset="78%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#063559" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="foamRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.85" />
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="hullSail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="hullYacht" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <mask id="crescentMask">
+      <circle cx="0" cy="0" r="14" fill="#ffffff" />
+      <circle cx="6" cy="-3" r="12" fill="#000000" />
+    </mask>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="textShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4.5" flood-color="#01040b" flood-opacity="0.92" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="838" height="188" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .heading-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      text-anchor: middle;
+    }
+    .sub-white {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.6px;
+      text-anchor: middle;
+      fill: #f8fafc;
+    }
+
+    @keyframes waveA {
+      0%, 100% { transform: translate3d(-40px, 0, 0); }
+      50% { transform: translate3d(40px, 2px, 0); }
+    }
+    @keyframes waveB {
+      0%, 100% { transform: translate3d(36px, 1px, 0); }
+      50% { transform: translate3d(-36px, -2px, 0); }
+    }
+    @keyframes waveC {
+      0%, 100% { transform: translate3d(-48px, -1px, 0); }
+      50% { transform: translate3d(48px, 2px, 0); }
+    }
+
+    /* Gerak lambat langit: bulan &amp; bintang */
+    @keyframes moonDrift {
+      0%, 100% { transform: translate3d(728px, 34px, 0) rotate(-6deg); }
+      50% { transform: translate3d(704px, 39px, 0) rotate(6deg); }
+    }
+    @keyframes starDriftA {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.45; }
+      50% { transform: translate3d(18px, -3px, 0); opacity: 0.95; }
+    }
+    @keyframes starDriftB {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.35; }
+      50% { transform: translate3d(-22px, 2px, 0); opacity: 0.85; }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.95; }
+    }
+
+    /* Kapal melintas penuh */
+    @keyframes sailPass {
+      0% { transform: translate3d(-110px, 125px, 0); }
+      100% { transform: translate3d(930px, 125px, 0); }
+    }
+    @keyframes yachtPass {
+      0% { transform: translate3d(940px, 146px, 0); }
+      100% { transform: translate3d(-140px, 146px, 0); }
+    }
+    @keyframes bobGentle {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(-1.5deg); }
+      50% { transform: translate3d(0, -2.5px, 0) rotate(1.5deg); }
+    }
+
+    .wave-a { animation: waveA 15s ease-in-out infinite; }
+    .wave-b { animation: waveB 12s ease-in-out infinite; }
+    .wave-c { animation: waveC 9.5s ease-in-out infinite; }
+
+    .moon-wrap {
+      animation: moonDrift 46s ease-in-out infinite;
+      will-change: transform;
+    }
+    .star-a {
+      animation: starDriftA 34s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+    .star-b {
+      animation: starDriftB 42s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+    .star-twinkle {
+      animation: starTwinkle 7.5s ease-in-out infinite;
+    }
+
+    .sail-track {
+      animation: sailPass 22s linear infinite;
+      will-change: transform;
+    }
+    .yacht-track {
+      animation: yachtPass 17s linear infinite;
+      will-change: transform;
+    }
+    .bob {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bobGentle 2.8s ease-in-out infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="840" height="190" fill="url(#bgSea)" />
+    <rect width="840" height="190" fill="url(#oceanGlow)" />
+
+    
+    <g fill="#f8fafc">
+      <circle class="star-a" cx="76" cy="28" r="1.4" />
+      <circle class="star-b" cx="148" cy="48" r="1.1" />
+      <circle class="star-twinkle" cx="212" cy="24" r="1.5" />
+      <circle class="star-a" cx="592" cy="26" r="1.2" />
+      <circle class="star-b" cx="654" cy="52" r="1.4" />
+      <circle class="star-twinkle" cx="794" cy="64" r="1.1" />
+      <path class="star-twinkle" d="M 112,72 L 113.5,75.5 L 117,77 L 113.5,78.5 L 112,82 L 110.5,78.5 L 107,77 L 110.5,75.5 Z" opacity="0.7" />
+      <path class="star-a" d="M 684,22 L 685.2,24.8 L 688,26 L 685.2,27.2 L 684,30 L 682.8,27.2 L 680,26 L 682.8,24.8 Z" opacity="0.75" />
+    </g>
+
+    
+    <g class="moon-wrap">
+      <circle cx="0" cy="0" r="34" fill="url(#moonHalo)" />
+      <circle cx="0" cy="0" r="14" fill="url(#moonGrad)" mask="url(#crescentMask)" filter="url(#softGlow)" />
+    </g>
+
+    
+    <g filter="url(#textShadow)">
+      <text class="heading-text" x="420" y="58" fill="url(#titleGrad)">Thanks for visiting! Have a great day.</text>
+      <text class="sub-white" x="420" y="84">Star my repositories if you find them interesting.</text>
+    </g>
+
+    
+    <path class="wave-a" d="M -160,122 C -20,108 90,140 230,122 C 370,104 500,138 650,120 C 800,102 950,134 1160,118 L 1160,205 L -160,205 Z" fill="url(#waveDeep)" />
+
+    
+    <g class="sail-track">
+      <g class="bob">
+        <line x1="18" y1="0" x2="18" y2="-20" stroke="#e0f2fe" stroke-width="1.2" />
+        <polygon points="18,-19 5,-3 18,-3" fill="#f8fafc" opacity="0.95" />
+        <polygon points="20,-14 31,-3 20,-3" fill="#7dd3fc" opacity="0.88" />
+        <path d="M 2,-3 L 35,-3 L 29,4 L 8,4 Z" fill="url(#hullSail)" />
+        <line x1="-14" y1="2" x2="2" y2="2" stroke="#bae6fd" stroke-width="1.3" opacity="0.65" />
+      </g>
+    </g>
+
+    
+    <path class="wave-b" d="M -160,138 C 10,122 130,156 280,136 C 430,116 580,152 740,132 C 890,112 1030,144 1180,130 L 1180,205 L -160,205 Z" fill="url(#waveMid)" />
+
+    
+    <g class="yacht-track">
+      <g class="bob">
+        <path d="M 10,-3 L 17,-10 L 31,-10 L 35,-3 Z" fill="#f8fafc" />
+        <polygon points="14,-4 18,-8.5 25,-8.5 23,-4" fill="#0284c7" />
+        <path d="M 0,-3 L 48,-3 L 41,5 L 7,5 Z" fill="url(#hullYacht)" />
+        <line x1="8" y1="2.5" x2="40" y2="2.5" stroke="#0369a1" stroke-width="1.5" opacity="0.7" />
+        <line x1="49" y1="3" x2="72" y2="3" stroke="#e0f2fe" stroke-width="1.6" opacity="0.72" />
+        <line x1="52" y1="5" x2="65" y2="5" stroke="#7dd3fc" stroke-width="1.1" opacity="0.52" />
+      </g>
+    </g>
+
+    
+    <path class="wave-c" d="M -160,156 C 20,140 150,174 300,154 C 450,134 610,170 770,150 C 920,130 1050,162 1180,150 L 1180,205 L -160,205 Z" fill="url(#waveFore)" />
+    <path class="wave-c" d="M -160,156 C 20,140 150,174 300,154 C 450,134 610,170 770,150 C 920,130 1050,162 1180,150" fill="none" stroke="url(#foamRim)" stroke-width="2" filter="url(#softGlow)" />
+  </g>
+
+  <rect x="1" y="1" width="838" height="188" rx="16" fill="none" stroke="#1e293b" stroke-width="1.5" />
+</svg>
