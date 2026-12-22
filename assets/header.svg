@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="100%" role="img" aria-label="Hi there, I&#39;m Rizki Maulana">
+  <defs>
+    
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#060f1f" />
+      <stop offset="100%" stop-color="#041529" />
+    </linearGradient>
+
+    
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+
+    <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="55%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    
+    <linearGradient id="scanVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scanHoriz" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <pattern id="techGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#38bdf8" stroke-opacity="0.065" stroke-width="0.7" />
+      <circle cx="0" cy="0" r="0.9" fill="#38bdf8" fill-opacity="0.18" />
+    </pattern>
+
+    
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95" />
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="840" height="200" fill="url(#gridFade)" />
+    </mask>
+
+    
+    <filter id="tinyGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="textGlow" x="-20%" y="-35%" width="140%" height="170%">
+      <feGaussianBlur stdDeviation="5.5" result="aura" />
+      <feMerge>
+        <feMergeNode in="aura" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="838" height="198" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+    }
+    .sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .badge-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .hud-meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes lineGrow {
+      from { transform: scaleX(0); opacity: 0; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes scanDown {
+      0% { transform: translateY(-60px); }
+      100% { transform: translateY(230px); }
+    }
+    @keyframes scanRight {
+      0% { transform: translateX(-260px) skewX(-18deg); }
+      100% { transform: translateX(1080px) skewX(-18deg); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.72); }
+    }
+    @keyframes circuitFlow {
+      from { stroke-dashoffset: 180; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes barWave {
+      0%, 100% { transform: scaleY(0.28); opacity: 0.45; }
+      50% { transform: scaleY(1); opacity: 0.95; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes sparkFloat {
+      0%, 100% { transform: translateY(0px); opacity: 0.25; }
+      50% { transform: translateY(-10px); opacity: 0.9; }
+    }
+
+    .anim-title { animation: fadeSlideUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-sub { opacity: 0; animation: fadeSlideUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.16s forwards; }
+    .anim-line { transform-origin: 48px 136px; animation: lineGrow 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards; }
+    .scan-v { animation: scanDown 7.5s linear infinite; }
+    .scan-h { animation: scanRight 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .dot-pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor { animation: cursorBlink 1.1s steps(1) infinite; }
+
+    .flow-1 { stroke-dasharray: 28 152; animation: circuitFlow 3.8s linear infinite; }
+    .flow-2 { stroke-dasharray: 22 158; animation: circuitFlow 4.6s linear infinite reverse; }
+    .flow-3 { stroke-dasharray: 34 146; animation: circuitFlow 3.2s linear infinite; }
+
+    .geo-cw { transform-origin: 736px 104px; animation: spinSlow 26s linear infinite; }
+    .geo-ccw { transform-origin: 736px 104px; animation: spinRev 18s linear infinite; }
+
+    .bar { transform-box: fill-box; transform-origin: bottom center; }
+    .b1 { animation: barWave 1.4s ease-in-out infinite; }
+    .b2 { animation: barWave 1.8s ease-in-out 0.2s infinite; }
+    .b3 { animation: barWave 1.2s ease-in-out 0.4s infinite; }
+    .b4 { animation: barWave 1.6s ease-in-out 0.1s infinite; }
+    .b5 { animation: barWave 1.9s ease-in-out 0.35s infinite; }
+    .b6 { animation: barWave 1.3s ease-in-out 0.5s infinite; }
+
+    .sp1 { animation: sparkFloat 4.2s ease-in-out infinite; }
+    .sp2 { animation: sparkFloat 5.1s ease-in-out 0.8s infinite; }
+    .sp3 { animation: sparkFloat 3.9s ease-in-out 1.4s infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="840" height="200" fill="url(#bgBase)" />
+
+    
+    <rect width="840" height="200" fill="url(#techGrid)" mask="url(#gridMask)" />
+
+    
+    <g fill="none" stroke="#1e3a5f" stroke-width="1.2" opacity="0.65">
+      <path d="M 48,168 L 280,168 L 302,150 L 520,150" />
+      <path d="M 48,30 L 210,30 L 232,48 L 410,48" />
+      <path d="M 552,168 L 598,168 L 616,154 L 642,154" />
+    </g>
+
+    
+    <g fill="none" stroke-width="1.8" stroke-linecap="round" filter="url(#tinyGlow)">
+      <path class="flow-1" d="M 48,168 L 280,168 L 302,150 L 520,150" stroke="#38bdf8" />
+      <path class="flow-2" d="M 48,30 L 210,30 L 232,48 L 410,48" stroke="#7dd3fc" />
+      <path class="flow-3" d="M 552,168 L 598,168 L 616,154 L 642,154" stroke="#0ea5e9" />
+    </g>
+
+    
+    <g fill="none">
+      <circle class="geo-cw" cx="736" cy="104" r="64" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="18 10 4 10" />
+      <circle class="geo-ccw" cx="736" cy="104" r="46" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="6 8" />
+      <circle cx="736" cy="104" r="24" stroke="#0ea5e9" stroke-opacity="0.2" stroke-width="1" />
+    </g>
+
+    
+    <rect class="scan-v" x="0" y="0" width="840" height="42" fill="url(#scanVert)" />
+    <rect class="scan-h" x="0" y="0" width="180" height="200" fill="url(#scanHoriz)" />
+
+    
+    <g fill="#38bdf8">
+      <rect class="bar b1" x="568" y="156" width="4" height="20" rx="2" />
+      <rect class="bar b2" x="576" y="156" width="4" height="20" rx="2" />
+      <rect class="bar b3" x="584" y="156" width="4" height="20" rx="2" />
+      <rect class="bar b4" x="592" y="156" width="4" height="20" rx="2" />
+      <rect class="bar b5" x="600" y="156" width="4" height="20" rx="2" />
+      <rect class="bar b6" x="608" y="156" width="4" height="20" rx="2" />
+    </g>
+
+    
+    <g fill="#7dd3fc">
+      <circle class="sp1" cx="560" cy="46" r="1.5" />
+      <circle class="sp2" cx="618" cy="118" r="1.3" />
+      <circle class="sp3" cx="465" cy="162" r="1.4" />
+    </g>
+
+    
+    <rect x="0" y="28" width="4.5" height="144" rx="2.2" fill="url(#accentVert)" filter="url(#tinyGlow)" />
+
+    
+    <g fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4">
+      <path d="M 18,30 L 18,18 L 30,18" />
+      <path d="M 822,30 L 822,18 L 810,18" />
+      <path d="M 18,170 L 18,182 L 30,182" />
+      <path d="M 822,170 L 822,182 L 810,182" />
+    </g>
+
+    
+    <g transform="translate(646, 30)">
+      <rect width="154" height="32" rx="16" fill="#07192e" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.1" />
+      <circle class="dot-pulse" cx="20" cy="16" r="3.8" fill="#38bdf8" filter="url(#tinyGlow)" />
+      <text class="badge-text" x="34" y="20.5" fill="#e0f2fe">rizkim1238</text>
+    </g>
+
+    
+    <g class="anim-title">
+      <text class="title" x="48" y="106" fill="#38bdf8" opacity="0.28" filter="url(#textGlow)">
+        Hi there, I'm <tspan fill="#7dd3fc">Rizki Maulana</tspan>
+      </text>
+      <text class="title" x="48" y="106" fill="#ffffff">
+        Hi there, I'm <tspan fill="url(#nameGrad)">Rizki Maulana</tspan>
+      </text>
+    </g>
+
+    
+    <rect class="anim-line" x="48" y="136" width="224" height="2.6" rx="1.3" fill="url(#accentCyan)" filter="url(#tinyGlow)" />
+    <text class="sub anim-sub" x="288" y="140.5" fill="#cbd5e1">// profile.readme<tspan class="cursor" fill="#7dd3fc" filter="url(#tinyGlow)">_</tspan></text>
+
+    
+    <text class="hud-meta" x="802" y="176" text-anchor="end" fill="#94a3b8">SYS:ONLINE // @rizkim1238</text>
+  </g>
+
+  
+  <rect x="1" y="1" width="838" height="198" rx="16" fill="none" stroke="#1e293b" stroke-width="1.5" />
+</svg>
