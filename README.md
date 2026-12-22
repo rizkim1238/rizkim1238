@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/rizkii.svg" width="100%" alt="Hi there, I'm Rizki Maulana" />
+  <img src="./assets/header.svg" width="100%" alt="Hi there, I'm Rizki Maulana" />
 </div>
 
 <div align="center">
