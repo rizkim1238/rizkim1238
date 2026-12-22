@@ -38,35 +38,24 @@
 ---
 
 ## Contribution Activity
-- name: Modernize Pac-Man SVG
-        run: |
-          python3 - <<'EOF'
-          from pathlib import Path
 
-          for path in Path("dist").glob("*.svg"):
-              svg = path.read_text(encoding="utf-8")
-
-              # Contoh swap warna dasar biar lebih nyatu ke tema gelap/cyan
-              replacements = {
-                  "#196127": "#0b3b60",
-                  "#239a3b": "#0284c7",
-                  "#7bc96f": "#38bdf8",
-                  "#c6e48b": "#7dd3fc",
-                  "#ebedf0": "#0f172a",
-              }
-              for old, new in replacements.items():
-                  svg = svg.replace(old, new)
-
-              # Tambah border radius halus di root svg bila belum ada
-              if 'style="' not in svg[:300]:
-                  svg = svg.replace(
-                      "<svg ",
-                      '<svg style="border-radius:14px;background:#050a14;" ',
-                      1,
-                  )
-
-              path.write_text(svg, encoding="utf-8")
-          EOF
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/rizkim1238/rizkim1238/output/pacman-contribution-graph-dark.svg"
+      width="100%"
+    />
+  </picture>
+</div>
 ---
 
 ## Connect with Me
